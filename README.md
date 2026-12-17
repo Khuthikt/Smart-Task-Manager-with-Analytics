@@ -1,36 +1,38 @@
-# Smart-Task-Manager-with-Analytics
-Smart Task Manager with Analytics is a full-stack web app that lets users manage tasks, track priorities, and visualize productivity with an interactive dashboard and charts. Built with Flask, SQLite, and Pandas, it’s clean, functional, and portfolio-ready.
-
-
 # Smart Task Manager with Analytics
 
-A modern **full-stack task management web app** built with **Flask, SQLite, HTML, CSS, and Pandas**. This project allows users to create, edit, complete, delete, and track tasks while providing a **dashboard and analytics** for productivity insights.
+A full-stack task manager with a productivity dashboard and analytics charts, built with **Flask**, **SQLite** and **Pandas**.
 
----
+<!-- Add screenshots: docs/dashboard.png, docs/analytics.png -->
 
-## **Features**
+## Features
+- ✅ Create, edit, complete and delete tasks
+- 🎯 Priority levels — Low, Medium, High
+- 🔍 Search tasks by title
+- 📊 Dashboard — total, pending and completed counts
+- 📈 Analytics — Chart.js charts of task status and due dates, powered by Pandas
+- 💻 Responsive UI with tooltips on actions
+- 🗄️ SQLite storage — no database server needed
 
-- ✅ **Add, Edit, Complete, Delete Tasks**  
-- 📊 **Dashboard** showing total, pending, and completed tasks  
-- 📈 **Analytics Page** with charts for task status and due dates  
-- 🔍 **Search Tasks** by title  
-- 🎨 **Priority Levels** (Low, Medium, High)  
-- 💻 **Responsive, Modern UI** with hover tooltips on action buttons  
-- 🗄 **SQLite Database** for storing all tasks  
+## Tech
+| Layer | Tools |
+|---|---|
+| Backend | Python, Flask |
+| Database | SQLite |
+| Data analysis | Pandas |
+| Frontend | HTML, CSS, JavaScript, Chart.js |
 
----
+## Run locally
+```bash
+cd "Smart Task Manager with Analytics"
+pip install flask pandas
+python app.py
+```
+Then open http://127.0.0.1:5000/
 
+## What I learnt
+- Structuring a Flask app with templates and static assets
+- CRUD with SQLite and turning task data into insights with Pandas
+- Building interactive charts with Chart.js
 
-## **Technologies Used**
-
-- **Backend:** Python, Flask  
-- **Database:** SQLite  
-- **Frontend:** HTML, CSS, JavaScript  
-- **Data Analysis:** Pandas  
-- **Charts:** Chart.js (for analytics)  
-
----
-
-How to run
-1. Install dependencies: pip install -r requirements.txt or pip install flask pandas
-2. Run python app.py
+## Author
+**Khuthadzo Netshiswinzhe** — Lead Software Engineer · [GitHub](https://github.com/Khuthikt)
